@@ -218,4 +218,13 @@ An automated portal that does not require human interference which give complete
 - within community each transaction should result in contribution toward community development.
 - identify business that will work with us and pay %tage of transaction to community building.
 
+# community finance #5 report card
+- creating app report community incident
+- make member participants in ranking content
+- create influencer
+- create speaker
+- create leader
+- empower people
+- report local and community info..
+
 
