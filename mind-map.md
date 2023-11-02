@@ -1,0 +1,220 @@
+# hard problem
+Are human hardwired for negativity? 
+- like to control, power..
+- dont like other to succeed..
+- dont like to listen..
+- lack of objectivity, biases ..
+- lack empathy, sympathy..
+- dont want to invest in future..
+- scared of failure..
+- dwell in dark thoughts
+- reforming self..
+- instantaneous result..
+- lack of feedback..
+- impress, why..
+- saggregation culture, class, food, ethnic..
+- suppress other and not empowering other..
+- distrust..
+- envy..
+- dependency..
+- resentment..
+- stubborn..
+- shortsighted..
+- resist change..
+- ripple effect..
+- uncertainity..
+- controlling emotion, directing it wisely..
+- avoiding corruption..
+- honesty..
+- hierarchy..
+- one pulse, one goal, long haul..
+
+# fit
+- survival of fittest..
+- ikigai..
+- improve efficiency & effectiveness..
+
+# approach
+- create framework
+- create verticals
+- create horizontal
+
+# goal
+- Community - Priority and Goal
+- Place - trust, loyalty, and a sense of belonging
+- People - Vision
+- Culture
+- Environment
+- Economy
+- Health
+- Education
+- Safety
+
+# values
+- Engagement
+- Connect people
+- Crafting goal
+- Focus Group
+- Collaboration
+- Trust
+- Inclusion
+- Respect
+- Accountability
+- Empathy
+- Feedback
+- Transparency - Driver, Measure, Decision, Finance
+- Partnership
+
+# objective
+- define and achieve objective..
+- submit idea, if difference of opinion, refer to SME
+- creative ideas - shorterm, longterm
+- empower people to submit thought
+- process to discuss ideas
+- plan, backup, create reserves
+- focus on goal
+- no pain no gain
+- leave diff, join for cause
+
+# larger cause
+- without sacrifice of desire/$/time etc...
+- agree on common term
+- dont judge people
+- learn to adjust
+- build trust
+- respect
+- empower
+- priortize
+- community hood
+- listen/observe
+- create leader/identify leader - The heart of good leadership is sacrifice
+- continuously communicate a goal of a better future.
+- be humble
+- serve ur community
+- help introvert - connect people - build momentum
+
+# establish
+- Community Finance
+- Objective economic growth
+- Social Impact
+- Local Focus
+- Community Revitalization: Study, Schools, Univ, Canteen, YMCA
+- achieve objective..
+- submit idea, if difference of opinion, refer to SME
+- selfless, know ur past and know ur future and contribute selflessly under one goal
+
+# fact and history
+- community should writes their own history..
+- research your history - take leads, derive..
+
+# safety & security
+- define protocol..
+- create swot team..
+- safe n secure env
+
+# sme
+- identify create sme..
+- know your community..
+- know who to ask..
+- onbaord..
+
+# campaign
+- share, inform other community..
+- set narrative and task..
+
+# meet
+- at dawn, regular, we care we meet
+
+# markup
+- mark days and recall to stay connected
+
+# invest
+- technology..
+- financial..
+- education..
+
+# help
+- old community member
+- single community member
+- financial help member
+- last ride help
+- food help
+
+# ally, same obj 
+- work with other community
+- uplift other community
+- define influence approach
+
+# feedback
+- discuss shortcoming
+- productive feedback
+- dont judge
+- take action item
+
+# incubate
+- connect with sme
+= connect each other
+- help eache other
+- inspire each other
+- train each other
+- connect college kids with working elders
+- identify young potential
+- incubate young project
+- support young project
+- establish research culture
+- identify domain and guidance
+- place job each other
+- finance guidance
+- education guidance
+- financial planning
+- realestate planning
+- operate nimble project
+- catalyze, educate, inspire
+- capital provider
+- research, robotic stepup
+
+# community finance and business
+- when community stalls at socio-economy, decline start..
+- if individual aren't growing community isn't growing..
+- with individual business community may or may not benefit..
+- with community business, community will surely benefit with reinvestement..
+- community doesnt grow by catering flow within community, inflow should happen from external community.
+
+# live-work
+- living in suburb and investing business in city
+
+# finance thought
+- start business with donation..
+- reinvest for new business
+- setup SME 
+- explore community work model
+- explore build operate transfer model
+- transparency is key to finance
+- community has to give footfall to keep business afloat..
+- project has to get footfall from onther community...
+- execution has to be topclass for this sustainability. 
+- community share losses but community share success
+- for footprint, create product for target consumer
+
+# finance and social portal
+community need transparency and accountability
+- decision process
+- finance
+- project driver and measures
+- accountability on project executor.
+An automated portal that does not require human interference which give complete picture of project, task, responsible entity, fund inflow and outflow.
+
+# under community finance
+- identifying and acquisition of apt community and recyle $ in community
+
+# under community finance
+- barber shop
+- grocery shop
+- canteen
+- oil/mechanic shop
+
+# contribution
+- within community each transaction should result in contribution toward community development.
+- identify business that will work with us and pay %tage of transaction to community building.
+
+
