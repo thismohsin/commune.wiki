@@ -180,9 +180,6 @@ Are human hardwired for negativity?
 - with community business, community will surely benefit with reinvestement..
 - community doesnt grow by catering flow within community, inflow should happen from external community.
 
-# live-work
-- living in suburb and investing business in city
-
 # finance thought
 - start business with donation..
 - reinvest for new business
@@ -194,26 +191,30 @@ Are human hardwired for negativity?
 - project has to get footfall from onther community...
 - execution has to be topclass for this sustainability. 
 - community share losses but community share success
-- for footprint, create product for target consumer
+- for footprint, create product for target consumer.
 
-# finance and social portal
+# finance portal
 community need transparency and accountability
 - decision process
 - finance
 - project driver and measures
-- accountability on project executor.
+- accountability on project executor
+- transparency
 An automated portal that does not require human interference which give complete picture of project, task, responsible entity, fund inflow and outflow.
 
-# under community finance
-- identifying and acquisition of apt community and recyle $ in community
+# community finance #1 live-work
+- living in suburb and investing business in city
 
-# under community finance
+# community finance #2 apt
+- identifying and acquisition of apt community and recycle $ in community
+
+# community finance #3 shops
 - barber shop
 - grocery shop
 - canteen
 - oil/mechanic shop
 
-# contribution
+# community finance #4 contribution
 - within community each transaction should result in contribution toward community development.
 - identify business that will work with us and pay %tage of transaction to community building.
 
