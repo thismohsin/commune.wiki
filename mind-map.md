@@ -103,6 +103,12 @@ Are human hardwired for negativity?
 - submit idea, if difference of opinion, refer to SME
 - selfless, know ur past and know ur future and contribute selflessly under one goal
 
+# meet
+- at dawn, regular, we care we meet
+
+# markup
+- mark days and recall facts to stay connected
+
 # fact and history
 - community should writes their own history..
 - research your history - take leads, derive..
@@ -121,12 +127,6 @@ Are human hardwired for negativity?
 # campaign
 - share, inform other community..
 - set narrative and task..
-
-# meet
-- at dawn, regular, we care we meet
-
-# markup
-- mark days and recall facts to stay connected
 
 # help
 - old community member
@@ -213,6 +213,7 @@ An automated portal that does not require human interference which give complete
 - grocery shop
 - canteen
 - oil/mechanic shop
+- restaurants
 - etc...
 
 # community finance #4 contribution
