@@ -146,6 +146,9 @@ Are human hardwired for negativity?
 - dont judge
 - take action item
 
+# ask
+- empower asking hard question - with and without anonymity
+
 # invest
 - technology..
 - financial..
