@@ -84,7 +84,7 @@ Are human hardwired for negativity?
 - build trust
 - respect
 - empower
-- priortize
+- prioritize
 - community hood
 - listen/observe
 - create leader/identify leader - The heart of good leadership is sacrifice
@@ -126,12 +126,7 @@ Are human hardwired for negativity?
 - at dawn, regular, we care we meet
 
 # markup
-- mark days and recall to stay connected
-
-# invest
-- technology..
-- financial..
-- education..
+- mark days and recall facts to stay connected
 
 # help
 - old community member
@@ -150,6 +145,11 @@ Are human hardwired for negativity?
 - productive feedback
 - dont judge
 - take action item
+
+# invest
+- technology..
+- financial..
+- education..
 
 # incubate
 - connect with sme
@@ -213,6 +213,7 @@ An automated portal that does not require human interference which give complete
 - grocery shop
 - canteen
 - oil/mechanic shop
+- etc...
 
 # community finance #4 contribution
 - within community each transaction should result in contribution toward community development.
