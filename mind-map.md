@@ -229,4 +229,11 @@ An automated portal that does not require human interference which give complete
 - empower people
 - report local and community info..
 
+# community finance #6 incubate
+- accept community ideas
+- work with community school to execute project with community kid
+- fund project with community fund
+- use project with community fund
+- more then revenue stream, saving $, investing $ & empowering skills is driver for this project..
+
 
