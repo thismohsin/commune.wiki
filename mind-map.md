@@ -135,7 +135,7 @@ Are human hardwired for negativity?
 - last ride help
 - food help
 
-# ally, same obj 
+# ally
 - work with other community
 - uplift other community
 - define influence approach
@@ -153,7 +153,7 @@ Are human hardwired for negativity?
 
 # incubate
 - connect with sme
-= connect each other
+- connect each other
 - help eache other
 - inspire each other
 - train each other
