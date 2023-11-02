@@ -203,7 +203,7 @@ community need transparency and accountability
 An automated portal that does not require human interference which give complete picture of project, task, responsible entity, fund inflow and outflow.
 
 # community finance #1 live-work
-- living in suburb and investing business in city
+- living in suburb and invest in city for business
 
 # community finance #2 apt
 - identifying and acquisition of apt community and recycle $ in community
