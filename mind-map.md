@@ -171,6 +171,9 @@ Are human hardwired for negativity?
 # ask
 - empower asking hard question - with and without anonymity
 
+# notification
+- notification and adherence..
+
 # invest
 - technology..
 - financial..
