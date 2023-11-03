@@ -19,7 +19,8 @@ may be:
 - forgot identity, moral and values..
 - did u not see past events which led u here..
 - did ur parent/leader failed u...
-- did ur u/generation forget..
+- did ur u/generation forgot..
+- didn't we cascade our past to present and future..
 - etc..
 
 # hard problem
