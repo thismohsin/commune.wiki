@@ -126,8 +126,9 @@ Are human hardwired for negativity?
 - submit idea, if difference of opinion, refer to SME
 - selfless, know ur past and know ur future and contribute selflessly under one goal
 
-# meet
+# meet and connect
 - at dawn, regular, we care we meet
+- consolidated public platform to speak, share, exchange idea (channel, workspace)..
 
 # markup
 - mark days and recall facts to stay connected
