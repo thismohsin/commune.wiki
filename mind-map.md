@@ -163,6 +163,7 @@ Are human hardwired for negativity?
 - work with other community
 - uplift other community
 - define influence approach
+- build network and relationship..
 
 # feedback
 - discuss shortcoming
@@ -177,6 +178,15 @@ Are human hardwired for negativity?
 - technology..
 - financial..
 - education..
+
+# sacrifice
+
+- failure is first step for success..
+- we may fail but we tried..
+- to be persistent with goal..
+- offer transparency..
+- financial loss, time loss, effort loss.. isnt this sacrifice required..
+- be humble to learn and achieve goal..
 
 # incubate
 - connect with sme
