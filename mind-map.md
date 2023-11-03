@@ -1,3 +1,27 @@
+# what brought u here..
+acknowledgement is first step toward fix
+
+may be:
+- help ur community
+- improve quality of life..
+- dis-functional community..
+- were u let down..
+- did u let down..
+- did u find urself useless..
+- finally u saw facade... real truth
+- did u became part of bluff..
+- were u enjoying..
+- caught off guard..
+- did u read THE book.. did u not realize..
+- didnt u read history.. did u not gain knowledge
+- didnt u understood what u read..
+- past teaches us about present..
+- forgot identity, moral and values..
+- did u not see past events which led u here..
+- did ur parent/leader failed u...
+- did ur u/generation forget..
+- etc..
+
 # hard problem
 Are human hardwired for negativity? 
 - like to control, power..
@@ -238,5 +262,6 @@ An automated portal that does not require human interference which give complete
 - fund project with community fund
 - use project with community fund
 - more then revenue stream, saving $, investing $ & empowering skills is driver for this project..
+
 
 
