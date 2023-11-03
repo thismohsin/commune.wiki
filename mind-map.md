@@ -4,6 +4,8 @@ acknowledgement is first step toward fix
 may be:
 - help community
 - improve quality of life..
+- self-sufficiency..
+- equity in community..
 - functional community..
 - socio-economic uplift..
 - forgot identity, moral and values..
