@@ -2,25 +2,21 @@
 acknowledgement is first step toward fix
 
 may be:
-- help ur community
+- help community
 - improve quality of life..
-- dis-functional community..
+- functional community..
+- socio-economic uplift..
+- forgot identity, moral and values..
 - were u let down..
 - did u let down..
-- did u find urself useless..
-- finally u saw facade... real truth
-- did u became part of bluff..
-- were u enjoying..
-- caught off guard..
+- finally u saw facade... 
+- enjoy and complacenncy..
 - did u read THE book.. did u not realize..
 - didnt u read history.. did u not gain knowledge
-- didnt u understood what u read..
 - past teaches us about present..
-- forgot identity, moral and values..
 - did u not see past events which led u here..
-- did ur parent/leader failed u...
-- did ur u/generation forgot..
-- didn't we cascade our past to present and future..
+- didnt understood legacy..
+- did u forgot to remember and cascade..
 - etc..
 
 # hard problem
@@ -147,7 +143,7 @@ Are human hardwired for negativity?
 - identify create sme..
 - know your community..
 - know who to ask..
-- onbaord..
+- onboard..
 
 # campaign
 - share, inform other community..
@@ -180,13 +176,12 @@ Are human hardwired for negativity?
 - financial..
 - education..
 
-# sacrifice
-
+# sacrifice & effort
 - failure is first step for success..
 - we may fail but we tried..
 - to be persistent with goal..
 - offer transparency..
-- financial loss, time loss, effort loss.. isnt this sacrifice required..
+- financial loss, time loss, effort loss.. easiest form of effort/sacrifice..
 - be humble to learn and achieve goal..
 
 # incubate
