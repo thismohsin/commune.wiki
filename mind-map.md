@@ -1,4 +1,4 @@
-# what brought u here..
+# why..
 acknowledgement is first step toward fix
 
 may be:
