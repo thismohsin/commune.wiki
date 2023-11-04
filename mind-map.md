@@ -56,6 +56,7 @@ Are human hardwired for negativity?
 - survival of fittest..
 - ikigai..
 - improve efficiency & effectiveness..
+- learn, mentorship, grow - bring best of people to set best of targets.
 
 # approach
 - create framework
