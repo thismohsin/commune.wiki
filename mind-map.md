@@ -137,6 +137,7 @@ Are human hardwired for negativity?
 # fact and history
 - community should writes their own history..
 - research your history - take leads, derive..
+- create local library, invest in it... to maintain ur history
 
 # safety & security
 - define protocol..
