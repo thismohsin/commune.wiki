@@ -277,5 +277,10 @@ An automated portal that does not require human interference which give complete
 - use project with community fund
 - more then revenue stream, saving $, investing $ & empowering skills is driver for this project..
 
+# community finance #7 library
+- setup/fund library..
+- rent books..
+- recycle fund to gather repository of community book..
+
 
 
