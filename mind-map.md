@@ -11,6 +11,7 @@ may be:
 - forgot identity, moral and values..
 - were u let down..
 - did u let down..
+- did leader let down..
 - finally u saw facade... 
 - enjoy and complacenncy..
 - did u read THE book.. did u not realize..
@@ -19,6 +20,7 @@ may be:
 - did u not see past events which led u here..
 - didnt understood legacy..
 - did u forgot to remember and cascade..
+- did abstract construct..undefined role let down..
 - etc..
 
 # hard problem
@@ -76,6 +78,7 @@ Are human hardwired for negativity?
 - Build Institution
 - vision and goals
 - size of community
+- agree on common terms..
 
 # values
 - Engagement
@@ -119,6 +122,7 @@ Are human hardwired for negativity?
 - be humble
 - serve ur community
 - help introvert - connect people - build momentum
+- automate eco-system and remove bureaucracy...
 
 # establish
 - Community Finance
@@ -136,6 +140,9 @@ Are human hardwired for negativity?
 
 # markup
 - mark days and recall facts to stay connected
+- why sub community didnt connect..
+- did sub community were forgotten...
+
 
 # fact and history
 - community should writes their own history..
@@ -169,12 +176,15 @@ Are human hardwired for negativity?
 - uplift other community
 - define influence approach
 - build network and relationship..
+- strengthen sub community
 
 # feedback
 - discuss shortcoming
 - productive feedback
 - dont judge
 - take action item
+- platform to question leads
+- write papers
 
 # ask
 - empower asking hard question - with and without anonymity
@@ -246,6 +256,7 @@ community need transparency and accountability
 - project driver and measures
 - accountability on project executor
 - transparency
+- remove bureaucracy through automation..
 An automated portal that does not require human interference which give complete picture of project, task, responsible entity, fund inflow and outflow.
 
 # community finance #1 live-work
