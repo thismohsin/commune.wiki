@@ -133,6 +133,8 @@ Are human hardwired for negativity?
 - achieve objective..
 - submit idea, if difference of opinion, refer to SME
 - selfless, know ur past and know ur future and contribute selflessly under one goal
+- vision, roles and responsibility
+- differentiate responsibility contribution vs donation...
 
 # meet and connect
 - at dawn, regular, we care we meet
@@ -189,6 +191,7 @@ Are human hardwired for negativity?
 # ask
 - empower asking hard question - with and without anonymity
 - leader not leading..?
+- platform..
 
 # notification
 - notification and adherence..
@@ -248,6 +251,7 @@ Are human hardwired for negativity?
 - execution has to be topclass for this sustainability. 
 - community share losses but community share success
 - for footprint, create product for target consumer.
+- financial worthiness of proejct..
 
 # finance portal
 community need transparency and accountability
