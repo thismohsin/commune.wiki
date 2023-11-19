@@ -135,6 +135,7 @@ Are human hardwired for negativity?
 - selfless, know ur past and know ur future and contribute selflessly under one goal
 - vision, roles and responsibility
 - differentiate responsibility contribution vs donation...
+- differentiate between saving money on project vs spending on institutional cause..
 
 # meet and connect
 - at dawn, regular, we care we meet
