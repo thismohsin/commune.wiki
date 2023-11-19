@@ -73,6 +73,9 @@ Are human hardwired for negativity?
 - Health
 - Education
 - Safety
+- Build Institution
+- vision and goals
+- size of community
 
 # values
 - Engagement
@@ -175,6 +178,7 @@ Are human hardwired for negativity?
 
 # ask
 - empower asking hard question - with and without anonymity
+- leader not leading..?
 
 # notification
 - notification and adherence..
@@ -213,6 +217,7 @@ Are human hardwired for negativity?
 - catalyze, educate, inspire
 - capital provider
 - research, robotic stepup
+- discuss ideas, fund project
 
 # community finance and business
 - when community stalls at socio-economy, decline start..
