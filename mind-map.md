@@ -138,6 +138,7 @@ Are human hardwired for negativity?
 - vision, roles and responsibility
 - differentiate responsibility contribution vs donation...
 - differentiate between saving money on project vs spending on institutional cause..
+- community over sub-community..
 
 # meet and connect
 - at dawn, regular, we care we meet
