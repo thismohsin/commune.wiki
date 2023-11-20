@@ -52,6 +52,7 @@ Are human hardwired for negativity?
 - avoiding corruption..
 - honesty..
 - hierarchy..
+- hallucination..
 - has def of sub community overrode community goal..
 - one pulse, one goal, long haul..
 
