@@ -127,6 +127,8 @@ Are human hardwired for negativity?
 - serve ur community
 - help introvert - connect people - build momentum
 - automate eco-system and remove bureaucracy...
+- off isolation..
+- echo importance...
 
 # establish
 - Community Finance
