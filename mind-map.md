@@ -166,6 +166,8 @@ Are human hardwired for negativity?
 - know your community..
 - know who to ask..
 - onboard..
+- internship..
+- funding study of skilled...
 
 # campaign
 - share, inform other community..
@@ -177,6 +179,8 @@ Are human hardwired for negativity?
 - financial help member
 - last ride help
 - food help
+- help large family..
+
 
 # ally
 - work with other community
@@ -213,6 +217,7 @@ Are human hardwired for negativity?
 - offer transparency..
 - financial loss, time loss, effort loss.. easiest form of effort/sacrifice..
 - be humble to learn and achieve goal..
+- encouragement for large family.. reward or share responsibility of big family...
 
 # incubate
 - connect with sme
