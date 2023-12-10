@@ -55,6 +55,8 @@ Are human hardwired for negativity?
 - hallucination..
 - has def of sub community overrode community goal..
 - one pulse, one goal, long haul..
+- clarity on role responsibility..
+- take notes from history..
 
 # fit
 - survival of fittest..
