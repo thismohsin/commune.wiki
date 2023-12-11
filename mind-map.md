@@ -1,5 +1,6 @@
 # why..
-acknowledgement is first step toward fix
+- being just, strive for excellence
+- acknowledgement is first step toward fix
 
 may be:
 - help community
