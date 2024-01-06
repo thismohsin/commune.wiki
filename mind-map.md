@@ -321,5 +321,9 @@ An automated portal that does not require human interference which give complete
 - rent books..
 - recycle fund to gather repository of community book..
 
-
+# community finance #8 Disaster Recovery Plan
+- Remote Warehouse
+- place security
+- food security
+- Place to utilize for gym, classes, canteen, weekend meets
 
