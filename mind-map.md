@@ -1,6 +1,8 @@
 # why..
 - being just, strive for excellence
 - acknowledgement is first step toward fix
+- community thrive with beautiful mind..
+- rich history, legacy, teaching - iqra
 
 may be:
 - help community
@@ -137,6 +139,7 @@ Are human hardwired for negativity?
 - Social Impact
 - Local Focus
 - Community Revitalization: Study, Schools, Univ, Canteen, YMCA
+- Health - Gym for Women, Kids etc..
 - achieve objective..
 - submit idea, if difference of opinion, refer to SME
 - selfless, know ur past and know ur future and contribute selflessly under one goal
@@ -154,7 +157,6 @@ Are human hardwired for negativity?
 - why sub community didnt connect..
 - did sub community were forgotten...
 
-
 # fact and history
 - community should writes their own history..
 - research your history - take leads, derive..
@@ -165,6 +167,7 @@ Are human hardwired for negativity?
 - define protocol..
 - create swot team..
 - safe n secure env
+- disaster recovery plan
 
 # sme
 - identify create sme..
@@ -185,6 +188,7 @@ Are human hardwired for negativity?
 - last ride help
 - food help
 - help large family..
+- support beggar or refugee
 
 
 # ally
