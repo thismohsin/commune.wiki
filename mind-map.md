@@ -314,14 +314,21 @@ An automated portal that does not require human interference which give complete
 - work with community school to execute project with community kid
 - fund project with community fund
 - use project with community fund
+- gather kids encourage them to learn execute project together
 - more then revenue stream, saving $, investing $ & empowering skills is driver for this project..
 
-# community finance #7 library
+# community finance ymma #7
+- warehouse/large-land converting into ymma with belonging room.
+- inception of idea and forming community…
+- using it for community service…
+- increasing scope of belonging room..
+
+# community finance #8 library
 - setup/fund library..
 - rent books..
 - recycle fund to gather repository of community book..
 
-# community finance #8 Disaster Recovery Plan
+# community finance #9 Disaster Recovery Plan
 - Remote Warehouse
 - place security
 - food security
